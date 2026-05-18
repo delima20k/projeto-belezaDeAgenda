@@ -5,7 +5,7 @@ import GlamContent from '../assets/glamContent.js';
 class Footer extends React.Component {
   render() {
     return (
-      <footer className="border-t border-white/70 bg-white/52 py-10 backdrop-blur-xl">
+      <footer className="border-t border-glam-blush/60 bg-glam-ice py-10">
         <div className="glam-container grid gap-8 md:grid-cols-[1fr_auto] md:items-start">
           <div>
             <div className="flex items-center gap-3">

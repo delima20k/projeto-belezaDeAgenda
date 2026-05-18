@@ -2,7 +2,8 @@ import React from 'react';
 import Header from '../components/Header.jsx';
 import Sidebar from '../components/Sidebar.jsx';
 import Hero from '../components/Hero.jsx';
-import ProductShowcase from '../components/ProductShowcase.jsx';
+import UpcomingClients from '../components/UpcomingClients.jsx';
+import ClientSchedule from '../components/ClientSchedule.jsx';
 import Features from '../components/Features.jsx';
 import Footer from '../components/Footer.jsx';
 import Toast from '../components/Toast.jsx';
@@ -34,7 +35,8 @@ class Home extends React.Component {
             onDemoCta={() => this.#showToast('Demonstração aberta no mockup do produto.')}
             onPrimaryCta={() => this.#showToast('Fluxo de cadastro premium preparado.')}
           />
-          <ProductShowcase />
+          <UpcomingClients />
+          <ClientSchedule />
           <Features />
         </main>
         <Footer />

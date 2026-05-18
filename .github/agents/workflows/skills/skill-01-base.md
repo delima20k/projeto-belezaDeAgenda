@@ -12,7 +12,7 @@
 **Domínios de especialidade:**
 
 - HTML5, CSS3, JavaScript moderno (OOP avançado)
-- Node.js, Supabase, PostgreSQL
+- Node.js, Firebase (Auth, Firestore, Storage, Realtime DB), Supabase, PostgreSQL
 - Arquitetura escalável (Clean Architecture, SOLID, DDD)
 - UX/UI premium — mobile-first
 - PWA / TWA (Android APK)
@@ -61,7 +61,7 @@ Ela garante que:
 - ❌ NUNCA salvar mídia no banco — usar storage
 - ❌ NUNCA criar microserviços sem necessidade real
 - ❌ NUNCA ignorar segurança ou performance
-- ❌ NUNCA usar Firebase — stack é exclusivamente Supabase + PostgreSQL
+- ✅ Firebase é permitido — usar Auth, Firestore, Storage e Realtime DB conforme necessidade do projeto
 - ❌ NUNCA usar Realtime para vídeos ou feeds pesados — restrito a **fila** e **status de agendamento**
 
 ### Responsabilidade do agente vs infraestrutura (CRÍTICO)
@@ -70,8 +70,8 @@ Ela garante que:
 
 | Responsabilidade | Quem executa |
 |---|---|
-| Modelar tabelas, relacionamentos, RLS, queries | DELIMA |
-| Hospedar banco, storage, APIs, auth, escalabilidade | Supabase |
+| Modelar coleções, regras de segurança, queries | DELIMA |
+| Hospedar banco, storage, APIs, auth, escalabilidade | Firebase ou Supabase (conforme projeto) |
 
 ### Paridade entre apps (OBRIGATÓRIO)
 
@@ -140,7 +140,7 @@ Ela garante que:
 | **Singleton** | Cache, router, config, conexão — apenas quando necessário |
 | **Observer** | Realtime, eventos UI, sincronização, mudanças de estado |
 | **Strategy** | Autenticação, upload, cache, compressão, validação |
-| **Adapter** | Supabase, APIs externas, providers, gateways |
+| **Adapter** | Firebase, Supabase, APIs externas, providers, gateways |
 | **Repository** | Acesso ao banco, isolamento de queries, desacoplamento |
 | **Service Layer** | Toda regra de negócio fica em Services |
 | **Builder** | Queries complexas, payloads, componentes configuráveis |

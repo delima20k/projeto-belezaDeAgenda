@@ -5,6 +5,9 @@ Registro de classes reutilizáveis do projeto. Manter em ordem alfabética por n
 | Nome | Arquivo | Camada DDD | Responsabilidade | Reutilizável em |
 |---|---|---|---|---|
 | AgendaGlamContentService | `src/services/AgendaGlamContentService.js` | application | Fornece conteúdo estruturado da landing Agenda Glam com cópias defensivas. | Landing SaaS, testes, futuras páginas comerciais |
+| ClientSchedule | `src/components/ClientSchedule.jsx` | ui | Renderiza calendário anual premium com animação de livro, day view e integração Firestore. | App profissional, dashboard, agenda mensal |
+| FirebaseClientService | `src/services/FirebaseClientService.js` | application | CRUD de agendamentos e upload de avatar no Firebase Firestore e Storage, com fallback mock. | UpcomingClients, ClientSchedule, app cliente e profissional |
+| FirebaseService | `src/firebase/FirebaseService.js` | infra | Singleton ESM que inicializa Firebase App, Firestore, Storage e Auth via Vite. | Toda integração Firebase do projeto |
 | AnimatedMenuButton | `src/components/AnimatedMenuButton.jsx` | ui | Renderiza botão hambúrguer animado por Framer Motion. | Headers e sidebars SaaS |
 | App | `src/App.jsx` | application | Controla o carregamento inicial e renderiza a página React principal. | Landing SaaS |
 | AppController | `src/modules/AppController.js` | application | Inicializa PWA, dependências, rotas, navegação e ciclo de tela. | App cliente e profissional |
@@ -42,3 +45,4 @@ Registro de classes reutilizáveis do projeto. Manter em ordem alfabética por n
 | StaticServer | `scripts/StaticServer.js` | infra | Serve arquivos estáticos locais sem dependências externas para validação do PWA. | Desenvolvimento local |
 | StoryRail | `src/components/StoryRail.js` | ui | Renderiza stories em vídeo com carregamento completo somente sob demanda. | Home, perfis e descoberta |
 | Toast | `src/components/Toast.jsx` | ui | Renderiza toast sofisticado para feedback visual da landing. | Landing SaaS e dashboards |
+| UpcomingClients | `src/components/UpcomingClients.jsx` | ui | Rail horizontal de cards de clientes agendados com status, avatar e scroll suave. | Home, app profissional, dashboard |
