@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-label="Detalhes de maquiagem em rosa suave">
+  <defs>
+    <linearGradient id="a" x1="142" y1="120" x2="780" y2="1010">
+      <stop stop-color="#fff9fc"/>
+      <stop offset=".5" stop-color="#ffd4e3"/>
+      <stop offset="1" stop-color="#cfeeff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" rx="72" fill="url(#a)"/>
+  <circle cx="624" cy="278" r="154" fill="#ff71aa" opacity=".28"/>
+  <circle cx="290" cy="430" r="205" fill="#fff" opacity=".62"/>
+  <path d="M208 704c120-122 337-118 482 10 30 27 33 73 6 103-33 37-89 72-176 82-120 13-236-22-333-91-36-25-36-73 21-104z" fill="#ffc9a8" opacity=".76"/>
+  <rect x="208" y="166" width="168" height="514" rx="84" fill="#72c8ef" opacity=".54"/>
+  <rect x="425" y="180" width="94" height="348" rx="47" fill="#ff6fa7" opacity=".5"/>
+</svg>

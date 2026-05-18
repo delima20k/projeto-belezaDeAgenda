@@ -1,0 +1,163 @@
+.app-shell {
+  min-height: 100vh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.screen-root {
+  width: min(100%, var(--screen-max));
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 18px 16px calc(var(--nav-height) + 22px);
+}
+
+.screen {
+  min-height: calc(100vh - 40px);
+  animation: screen-in .34s ease both;
+}
+
+.home-screen {
+  display: block;
+  padding-top: 76px;
+}
+
+.auth-screen {
+  min-height: calc(100vh - 36px);
+  display: grid;
+  align-content: center;
+  gap: 28px;
+}
+
+.home-top,
+.screen-top,
+.profile-cover {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 2px 18px;
+}
+
+.home-top h1,
+.screen-top h1,
+.auth-hero h1,
+.profile-cover h1 {
+  margin: 4px 0 0;
+  font-size: 32px;
+  line-height: 1.05;
+  font-weight: 850;
+}
+
+.auth-hero {
+  padding: 20px 2px 0;
+}
+
+.auth-hero p,
+.hero-panel p,
+.profile-card p {
+  margin: 12px 0 0;
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.brand-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--pink);
+  font-weight: 850;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin: 24px 0 12px;
+}
+
+.section-heading h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.section-heading span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.feed-list,
+.queue-board,
+.profile-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.portfolio-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.portfolio-strip img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: var(--shadow-soft);
+}
+
+@keyframes screen-in {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (min-width: 760px) {
+  .screen-root {
+    padding: 30px 28px 116px;
+  }
+
+  .auth-screen {
+    grid-template-columns: 1.08fr .92fr;
+    align-items: center;
+  }
+
+  .home-top h1,
+  .screen-top h1,
+  .auth-hero h1,
+  .profile-cover h1 {
+    font-size: 44px;
+  }
+
+  .feed-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .queue-board,
+  .profile-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .screen-root {
+    padding-left: 34px;
+    padding-right: 34px;
+  }
+
+  .feed-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

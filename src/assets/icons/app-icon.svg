@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Beleza Agenda">
+  <defs>
+    <linearGradient id="bg" x1="72" y1="48" x2="430" y2="464" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ccecff"/>
+      <stop offset=".48" stop-color="#ffd7e6"/>
+      <stop offset="1" stop-color="#ffc6a8"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="156" y1="126" x2="356" y2="384" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff6ea8"/>
+      <stop offset="1" stop-color="#63bfe8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#bg)"/>
+  <path fill="#fff" opacity=".72" d="M98 370c44 56 132 77 212 49 74-25 120-91 114-158-7-78-79-130-153-129-89 1-174 77-173 238z"/>
+  <path fill="url(#mark)" d="M256 112c73 0 132 59 132 132 0 88-68 141-132 174-64-33-132-86-132-174 0-73 59-132 132-132zm0 66a66 66 0 1 0 0 132 66 66 0 0 0 0-132z"/>
+  <circle cx="256" cy="244" r="36" fill="#fff8fb"/>
+</svg>

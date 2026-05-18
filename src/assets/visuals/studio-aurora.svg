@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-label="Studio de beleza com luz azul bebê e rosa">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="900" y2="1100">
+      <stop stop-color="#dff5ff"/>
+      <stop offset=".45" stop-color="#ffe2ec"/>
+      <stop offset="1" stop-color="#ffc7ad"/>
+    </linearGradient>
+    <radialGradient id="b" cx=".38" cy=".18" r=".82">
+      <stop stop-color="#fff" stop-opacity=".9"/>
+      <stop offset=".58" stop-color="#fff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1100" rx="72" fill="url(#a)"/>
+  <rect x="88" y="96" width="724" height="908" rx="52" fill="url(#b)"/>
+  <circle cx="312" cy="286" r="128" fill="#fff8fb" opacity=".92"/>
+  <path d="M224 394c52-54 126-55 178-1 40 42 48 105 22 156-24 47-75 77-134 77-82 0-148-67-148-149 0-31 9-60 82-83z" fill="#ff8fbd" opacity=".48"/>
+  <rect x="468" y="246" width="232" height="392" rx="116" fill="#67c3ec" opacity=".5"/>
+  <rect x="178" y="720" width="548" height="58" rx="29" fill="#fff" opacity=".78"/>
+  <rect x="244" y="812" width="416" height="36" rx="18" fill="#ff7fae" opacity=".58"/>
+</svg>

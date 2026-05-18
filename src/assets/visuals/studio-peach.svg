@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-label="Salão moderno em tons pêssego e azul">
+  <defs>
+    <linearGradient id="a" x1="0" y1="1100" x2="900" y2="0">
+      <stop stop-color="#ffe4d5"/>
+      <stop offset=".5" stop-color="#fff7fb"/>
+      <stop offset="1" stop-color="#d8f4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1100" rx="72" fill="url(#a)"/>
+  <rect x="124" y="148" width="652" height="786" rx="70" fill="#fff" opacity=".52"/>
+  <path d="M170 604c62-152 200-252 353-246 88 4 164 41 224 96-34 148-149 263-300 288-102 17-201-11-277-138z" fill="#ff7aad" opacity=".32"/>
+  <circle cx="362" cy="356" r="132" fill="#ffbdd3" opacity=".68"/>
+  <circle cx="560" cy="476" r="158" fill="#a6e1f8" opacity=".64"/>
+  <rect x="226" y="798" width="448" height="46" rx="23" fill="#ff9f7e" opacity=".6"/>
+</svg>

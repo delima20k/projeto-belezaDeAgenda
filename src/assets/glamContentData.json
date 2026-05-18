@@ -1,0 +1,78 @@
+{
+  "menuItems": [
+    { "label": "Home", "icon": "home", "action": "home" },
+    { "label": "Agendamentos", "icon": "clock", "action": "appointments" },
+    { "label": "Clientes", "icon": "users", "action": "clients" },
+    { "label": "Agenda", "icon": "calendar", "action": "schedule" },
+    { "label": "Configuracoes", "icon": "settings", "action": "settings" },
+    { "label": "Entrar", "icon": "login", "action": "signin" },
+    { "label": "Cadastrar", "icon": "signup", "action": "signup" },
+    { "label": "Sair", "icon": "logout", "action": "signout" }
+  ],
+  "features": [
+    {
+      "title": "Agendamento inteligente",
+      "icon": "calendar",
+      "description": "Organize encaixes, retornos e horarios estrategicos com clareza visual."
+    },
+    {
+      "title": "Controle de clientes",
+      "icon": "users",
+      "description": "Preferencias, historico e detalhes de cada cliente em um so lugar."
+    },
+    {
+      "title": "Historico",
+      "icon": "shield",
+      "description": "Registre servicos, formulas, fotos e observacoes com acesso rapido."
+    },
+    {
+      "title": "Agenda premium",
+      "icon": "star",
+      "description": "Uma experiencia diaria fluida, bonita e desenhada para toque mobile."
+    },
+    {
+      "title": "Gestao financeira",
+      "icon": "credit",
+      "description": "Acompanhe receita, servicos campeoes e oportunidades de crescimento."
+    },
+    {
+      "title": "Lembretes automaticos",
+      "icon": "heart",
+      "description": "Reduza faltas e mantenha clientes proximos com comunicacoes elegantes."
+    }
+  ],
+  "stats": [
+    { "value": "+38%", "label": "produtividade" },
+    { "value": "92%", "label": "retornos previstos" },
+    { "value": "4.9", "label": "experiencia premium" }
+  ],
+  "productCards": [
+    {
+      "title": "Sistema de agenda inteligente",
+      "icon": "calendar",
+      "description": "Blocos de horario, lista de espera e encaixes com leitura visual imediata."
+    },
+    {
+      "title": "Gestao de clientes",
+      "icon": "users",
+      "description": "Ficha refinada com preferencias, tonalidades, alergias e proximos passos."
+    },
+    {
+      "title": "Controle financeiro",
+      "icon": "credit",
+      "description": "Indicadores suaves para entender receita, servicos e oportunidades."
+    }
+  ],
+  "appointments": [
+    { "service": "Coloracao gloss", "client": "Marina Alves", "time": "09:30", "progress": 70 },
+    { "service": "Corte bordado", "client": "Bianca Ramos", "time": "11:20", "progress": 54 },
+    { "service": "Tratamento luxe", "client": "Clara Melo", "time": "14:10", "progress": 82 }
+  ],
+  "footerLinks": [
+    { "label": "Home", "href": "#home" },
+    { "label": "Diferenciais", "href": "#features" },
+    { "label": "Demonstracao", "href": "#demo" },
+    { "label": "Politica de privacidade", "href": "#privacy" },
+    { "label": "Termos", "href": "#terms" }
+  ]
+}

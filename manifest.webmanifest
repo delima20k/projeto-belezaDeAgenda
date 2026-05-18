@@ -1,0 +1,19 @@
+{
+  "name": "Agenda Glam",
+  "short_name": "Glam",
+  "description": "SaaS premium para agenda, clientes e crescimento de salões femininos.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff8fb",
+  "theme_color": "#f8b8cf",
+  "icons": [
+    {
+      "src": "src/assets/icons/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
