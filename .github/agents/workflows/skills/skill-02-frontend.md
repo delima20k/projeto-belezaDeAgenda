@@ -108,3 +108,13 @@ const App = new NomeApp();
 - A porta padrão deve ser `4173`, com fallback automático para a próxima porta livre quando a porta inicial estiver ocupada.
 - O script padrão deve ser `npm.cmd start` no Windows ou `npm start` em ambientes compatíveis.
 - Logs locais do servidor devem ser ignorados por `.gitignore`.
+
+---
+
+## 9. DEPLOY VITE NO GITHUB PAGES
+
+- Projetos Vite no GitHub Pages devem publicar somente a pasta `dist` gerada por `npm run build`; nunca publicar o `index.html` fonte da raiz.
+- Repositorios de projeto devem configurar `base` no Vite com o nome exato do repositorio, no formato `/<nome-do-repositorio>/`.
+- O deploy deve usar GitHub Actions com `npm ci`, `npm run build`, `actions/upload-pages-artifact` apontando para `./dist` e `actions/deploy-pages`.
+- Depois do deploy, o HTML publicado nao pode referenciar `/src/main.jsx`; os assets devem apontar para arquivos versionados dentro de `/<nome-do-repositorio>/assets/`.
+- Manter teste automatizado validando `base` e workflow de Pages para evitar regressao.

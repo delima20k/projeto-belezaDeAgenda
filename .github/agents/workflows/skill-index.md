@@ -30,6 +30,7 @@
 | Nova funcionalidade completa | `skill-01-base.md`, `skill-07-testes.md`, `skill-09-refatoracao.md` |
 | Criar ou reutilizar classe | `skill-01-base.md` (§ Fluxo de Validação + CLASS_REGISTRY) |
 | Front-end / nova tela / layout / CSS | `skill-02-frontend.md` |
+| Deploy Vite no GitHub Pages | `skill-02-frontend.md` (§ Deploy Vite no GitHub Pages) |
 | Servidor local para PWA estático / localhost | `skill-02-frontend.md` (§ Servidor local para PWA estático) |
 | Animações / navegação / Router | `skill-02-frontend.md` (§ Router, § Animação de telas) |
 | Cards / componentes visuais | `skill-02-frontend.md` (§ Cards, § Componentes globais) |
